@@ -1,26 +1,47 @@
+
 // Wedding details: update these fields once the date, Muhurtham and venue are confirmed.
 const WEDDING = {
   // India Standard Time (IST). Confirm the year before publishing.
   dateTime: "2026-12-31T03:45:00+05:30",
+
   displayDate: "Thursday, 31 December 2026",
   displayTime: "Muhurtham · 3:45 AM",
+
   venueName: "Razam",
   venueCity: "Vizianagaram, Andhra Pradesh",
-  mapSearch: "Razam, Vizianagaram, Andhra Pradesh"
+
+  // Paste your exact Google Maps sharing link here.
+  mapUrl: "https://share.google/wWhnNj87JE7wVxIqK"
 };
+
 const byId = id => document.getElementById(id);
+
 function applyWeddingDetails() {
+
+  // Display wedding date in the hero section.
   byId("heroDate").textContent = WEDDING.dateTime
-    ? new Date(WEDDING.dateTime).toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"})
+    ? new Date(WEDDING.dateTime).toLocaleDateString("en-IN", {
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+      })
     : "Wedding date to be announced";
+
+  // Update wedding event details.
   byId("eventDate").textContent = WEDDING.displayDate;
   byId("eventTime").textContent = WEDDING.displayTime;
+
+  // Update venue details.
   byId("venueName").textContent = WEDDING.venueName;
   byId("venueCity").textContent = WEDDING.venueCity;
-  byId("mapLink").href = WEDDING.mapSearch
-    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(WEDDING.mapSearch)}`
-    : "https://maps.app.goo.gl/F22mfpcu6XAH3fdCA";
+
+  // Update Google Maps link using the exact URL.
+  byId("mapLink").href = WEDDING.mapUrl;
 }
+
+// Apply wedding details when the page loads.
+document.addEventListener("DOMContentLoaded", applyWeddingDetails);
+
 function renderCountdown() {
   const countdown = byId("countdown"), message = byId("countdownMessage");
   if (!WEDDING.dateTime || Number.isNaN(new Date(WEDDING.dateTime).getTime())) {
