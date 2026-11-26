@@ -5,7 +5,7 @@ const WEDDING = {
   dateTime: "2026-12-31T03:45:00+05:30",
 
   displayDate: "Wednesday, 30 December 2026",
-  displayTime: "Muhurtham · 3:45 AM",
+  displayTime: "Muhurtham · 3:45 AM(Dec 31- Thursday Early Morning)",
 
   venueName: "Razam",
   venueCity: "Vizianagaram, Andhra Pradesh",
