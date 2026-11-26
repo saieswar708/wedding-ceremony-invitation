@@ -4,7 +4,7 @@ const WEDDING = {
   // India Standard Time (IST). Confirm the year before publishing.
   dateTime: "2026-12-31T03:45:00+05:30",
 
-  displayDate: "Thursday, 31 December 2026",
+  displayDate: "Wednesday, 30 December 2026",
   displayTime: "Muhurtham · 3:45 AM",
 
   venueName: "Razam",
